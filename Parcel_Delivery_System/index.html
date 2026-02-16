@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Smart Parcel Login</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="login-body">
+
+<div class="login-card">
+
+    <div class="logo">📦</div>
+    <h1>Smart Parcel System</h1>
+
+    <div class="input-group">
+        <input type="text" id="username" required>
+        <label>Username</label>
+    </div>
+
+    <div class="input-group password-group">
+        <input type="password" id="password" required>
+        <label>Password</label>
+        <span class="toggle-password" onclick="togglePassword()">👁</span>
+    </div>
+
+    <select id="role" class="role-select">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+    </select>
+
+    <button onclick="login()" class="login-btn">Login</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function togglePassword() {
+    const pass = document.getElementById("password");
+    pass.type = pass.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>

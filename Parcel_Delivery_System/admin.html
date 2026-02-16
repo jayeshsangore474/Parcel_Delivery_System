@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+
+<div class="sidebar">
+    <h2>📦 Admin</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="main-content">
+
+    <h1>Smart Parcel Dashboard</h1>
+
+    <div class="stats">
+        <div class="stat-card">
+        <div id="stockInfo"></div>
+
+            <h3>Total Orders</h3>
+            <p id="totalOrders">0</p>
+        </div>
+        <div class="stat-card">
+            <h3>Total Revenue</h3>
+            <p id="totalRevenue">₹0</p>
+        </div>
+    </div>
+
+    <h3>Compartment Status</h3>
+    <div class="compartment-wrapper">
+        <div id="comp1" class="comp-box">Empty</div>
+        <div id="comp2" class="comp-box">Empty</div>
+        <div id="comp3" class="comp-box">Empty</div>
+    </div>
+
+    <h3>Orders</h3>
+    <div id="adminOrders" class="orders-grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
